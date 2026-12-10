@@ -83,13 +83,6 @@ Major package dependencies include:
 
 Additional package requirements can be identified directly from the library calls in `Main_analysis.R`.
 
-For maximum reproducibility, users are encouraged to record or archive the output of:
-
-```r
-sessionInfo()
-```
-
-for their local computing environment.
 
 ## Reproducing the Analysis
 
@@ -122,7 +115,6 @@ The script will read data from the `data/` directory and generate figures and ou
 | Figure 3 | Main_analysis.R |
 | Figure 4 | Main_analysis.R |
 
-*Update figure numbers as needed to match the final publication.*
 
 ## Data Availability
 
@@ -156,6 +148,7 @@ and cite this repository:
 Bahlai Lab.
 KBS_LB_phenology.
 https://github.com/BahlaiLab/KBS_LB_phenology
+https://doi.org/10.5281/zenodo.25072101
 ```
 
 ## Archived Version
@@ -163,7 +156,7 @@ https://github.com/BahlaiLab/KBS_LB_phenology
 A permanent archived version of this repository is available through Zenodo:
 
 ```text
-DOI: to be added after Zenodo archival
+DOI: https://doi.org/10.5281/zenodo.25072101
 ```
 
 ## Contact
