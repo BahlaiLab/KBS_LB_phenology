@@ -46,9 +46,6 @@ Sampling occurred across multiple agricultural and non-agricultural plant commun
 
 The analyses focus on native aphidophagous (aphid-feeding) lady beetles (Coleoptera: Coccinellidae) monitored at KBS LTER.
 
-Species names are provided using standardized taxonomic nomenclature.
-
-If species abbreviations are used within the datasets, they should be defined in the metadata table below.
 
 ## Data Files
 
